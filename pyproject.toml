@@ -8,7 +8,7 @@ authors = [
 dependencies = [
 "mandate==2.0.1",
 "aiohttp==3.9.3",
-"requests==2.31.0",
+"requests==2.33.0",
 "async-timeout",
 "homeassistant==2024.2.5",
 ]
